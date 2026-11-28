@@ -1,0 +1,19 @@
+1.How to run a py pogram on cmd e.g Hello world.py
+    .Open cmd
+    .cd to py file location (not the whole filepath)
+    .write 'python Hello world.py'
+    Et Viola! the program runs in the comand prompt terminal
+
+
+2. Python packages and comand prompt
+.we use pip => Package manager for pyhton modules and packages(already installed in later versions of py)
+
+package comands in cmd..
+. pip --version  => shows you the version of pip installed
+. install --upgrade pip => upgrades to the latest vesion oof pip
+. pip list  => lists all installed packages
+. pip list --outdated => lists all outdated packages
+. pip install 'package'  --upgrade => upgrades the package
+. pip install 'package'  => downloads a new package
+
+    For more package info visit Python's Packaging Index onlinepyinstaller --versionk

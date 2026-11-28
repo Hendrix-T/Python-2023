@@ -1,0 +1,4 @@
+Hello there!
+This the first text
+Written in the 'w' mode
+This is an added text ):

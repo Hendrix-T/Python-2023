@@ -1,0 +1,16 @@
+How to convert a python program into an executable(exe)
+
+(Windows anti-virus may prevent you from running this[Disable in virus & threat protection settings in Settings])
+(PIP and Pyinstaller must be installed/ updated)
+
+1. Create a folder with the program code, the icon image(saved as a .ico file)
+2. Open cmd and cd into the folder
+3. type "  pyinstaller -F                              #(To merge the whole folder into 1 file)
+                       -w                              #(To remove the terminal window(if not needed))
+                       -i icon_image.ico               #(To add icon image to .exe file)
+                       name_of_pyfile.py   "              #(Name of python file (should not have spaces))
+        (All this should be spaced on the same line)
+4. Once the process has been completed, open your folder
+5. Your executable file will be located in the dist folder
+
+       (You can covert jpg images to ico using an online ico converter)
